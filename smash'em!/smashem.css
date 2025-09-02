@@ -1,0 +1,134 @@
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); 
+    color: #4b2e05; 
+    margin: 0;
+    padding: 0 20px;
+    text-align: center; 
+}
+
+
+header {
+    background-color: #d35400; 
+    color: #fff8f0;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+#principalh1 {
+    margin: 0;
+    font-size: 3em;
+    letter-spacing: 3px;
+    font-weight: 700;
+    font-family: 'Quicksand', sans-serif;
+}
+
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: #fff8f0;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+    font-family: 'Quicksand', sans-serif;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+nav ul li a:hover {
+    color: #ffe6cc;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+main {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+
+main img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 25px auto;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(211, 115, 0, 0.3);
+}
+
+
+.introduction,
+#about,
+.how {
+    font-size: 1.2em;
+    line-height: 1.7;
+    color: #5a3e1b;
+    margin-bottom: 25px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 400;
+}
+
+
+h1 {
+    color: #a84300;
+    font-weight: 700;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #d35400;
+    padding-bottom: 8px;
+    font-family: 'Quicksand', sans-serif;
+    border-radius: 6px;
+}
+
+
+kbd {
+    background-color: #f7c59f;
+    border: 1px solid #d35400;
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    color: #6e3e00;
+    box-shadow: inset 0 -1px 0 #b34700;
+    font-size: 1em;
+}
+
+
+footer {
+    text-align: center;
+    padding: 25px 0;
+    color: #7a4a00;
+    font-size: 1em;
+    border-top: 2px solid #d35400;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 400;
+}
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 0 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}
+
+
+  
